@@ -1,0 +1,6 @@
+case_id,commit,provider,model,source_lang,target_lang,scenario,audio_id,network,ttft_ms,ttfa_ms,terms_correct,terms_total,critical_errors,omissions,added_content,cost_usd,status,evidence,notes
+SIM-001,,,,,,simulation,,,,,,,,,,,NOT_RUN,,
+LIVE-001,,,,zh,en,engineering,,,,,,,,,,,NOT_RUN,,
+LIVE-002,,,,en,zh,engineering,,,,,,,,,,,NOT_RUN,,
+LIVE-003,,,,ja,zh,travel,,,,,,,,,,,NOT_RUN,,
+LIVE-004,,,,th,zh,travel,,,,,,,,,,,NOT_RUN,,
